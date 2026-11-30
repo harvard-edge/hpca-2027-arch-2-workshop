@@ -8,6 +8,40 @@
   const config = window.SITE_CONFIG || {};
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* ---------- Light / dark theme toggle ----------
+     The <head> script sets data-theme before paint. A click saves the choice;
+     without a saved choice, the page follows the system setting. */
+  const root = document.documentElement;
+  const themeBtn = document.querySelector('.theme-toggle');
+  const themeMeta = document.querySelector('meta[name="theme-color"]');
+  const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
+
+  const savedTheme = () => {
+    try { const t = localStorage.getItem('theme'); return t === 'light' || t === 'dark' ? t : null; } catch (e) { return null; }
+  };
+  const applyTheme = (theme) => {
+    root.setAttribute('data-theme', theme);
+    if (themeBtn) {
+      const label = theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme';
+      themeBtn.setAttribute('aria-label', label);
+      themeBtn.title = label;
+    }
+    if (themeMeta) themeMeta.content = getComputedStyle(root).getPropertyValue('--theme-color').trim() || '#972b34';
+  };
+
+  applyTheme(savedTheme() || (systemDark.matches ? 'dark' : 'light'));
+
+  if (themeBtn) {
+    themeBtn.addEventListener('click', () => {
+      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      applyTheme(next);
+    });
+  }
+  const onSystemChange = (e) => { if (!savedTheme()) applyTheme(e.matches ? 'dark' : 'light'); };
+  if (systemDark.addEventListener) systemDark.addEventListener('change', onSystemChange);
+  else if (systemDark.addListener) systemDark.addListener(onSystemChange);
+
   /* ---------- OpenReview links ---------- */
   if (config.openreviewUrl) {
     document.querySelectorAll('.js-openreview').forEach((a) => {

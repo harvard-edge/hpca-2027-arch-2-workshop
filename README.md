@@ -73,7 +73,7 @@ Static site. No build step and no dependencies.
 ```text
 index.html        Page content (all sections)
 styles.css        Styles; color and font tokens are in :root at the top
-script.js         Mobile menu, active-nav highlight, date status and countdown, hero animation
+script.js         Light/dark theme toggle, mobile menu, active-nav highlight, date status and countdown, hero animation
 images/           Organizer photos (placeholder.svg for missing photos)
 favicon.png       Architecture 2.0 favicon
 .nojekyll         Serve files as-is on GitHub Pages
@@ -91,6 +91,7 @@ python3 -m http.server 8000
 - **OpenReview link:** set `openreviewUrl` in the `SITE_CONFIG` block near the end of `index.html`. All "Submit" buttons use it.
 - **Important dates:** in `#important-dates`, set `data-date="YYYY-MM-DD"` and the display text. Past dates are struck through, and the next date gets a countdown (AoE).
 - **CFP status badge:** `#cfp-status` reads `data-open` and `data-close` and shows "opens", "open", or "closed" by date.
+- **Themes:** light and dark color tokens are at the top of `styles.css`. The nav-bar toggle saves the choice in the browser; with no saved choice, the site follows the system setting.
 - **Schedule:** edit the `#program` timeline. Replace "Speaker TBA" and add times when confirmed.
 - **Accepted papers:** put PDFs in `papers/` and slides in `slides/`, then link them from the program.
 - **Organizer photo:** add the image to `images/` and update the `src` in `#team`.

@@ -42,7 +42,7 @@ Topics include AI for architecture (microarchitecture and accelerator design, DS
 
 **Submission window:** December 1, 2026 – February 1, 2027 (AoE). Review is **single-blind** (include author names and affiliations). Format: [HPCA 2027 paper template](https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference) ([LaTeX download](https://conf.researchr.org/getImage/hpca-2027/orig/hpca2027-latex-template.tar.gz)).
 
-The workshop is **nonarchival**. Accepted papers and slides are posted on the website with author permission. Submissions go through [OpenReview](https://openreview.net/forum?id=mOkQhjQMG0).
+The workshop is **nonarchival**. Accepted papers and slides are posted on the website with author permission. Submissions go through [OpenReview](https://openreview.net/group?id=ACM.org/HPCA/2027/Workshop/ARCH-2).
 
 ## Organizers
 

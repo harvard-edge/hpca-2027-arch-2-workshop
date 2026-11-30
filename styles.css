@@ -190,8 +190,10 @@ img { max-width: 100%; display: block; }
 .hero-figure { margin: 0; justify-self: center; width: min(100%, 340px); }
 .hero-figure svg { width: 100%; height: auto; overflow: visible; }
 .loop-track { fill: none; stroke: var(--line); stroke-width: 1.5; stroke-dasharray: 3 6; }
-.loop-arc { fill: none; stroke: var(--primary); stroke-width: 2; opacity: .55; }
-.loop-arrowhead { fill: var(--primary); opacity: .8; }
+/* Arc and arrowhead share one opaque color, so each arrow reads as one shape. */
+.hero-figure { --loop-arrow: color-mix(in srgb, var(--primary) 65%, var(--bg)); }
+.loop-arc { fill: none; stroke: var(--loop-arrow); stroke-width: 2; }
+.loop-arrowhead { fill: var(--loop-arrow); }
 .loop-node circle { fill: var(--card); stroke: var(--primary); stroke-width: 2; transition: fill .4s; }
 .loop-node text { font-family: var(--mono); font-size: 11px; font-weight: 500; text-anchor: middle; fill: var(--ink); transition: fill .4s; }
 .loop-node.active circle { fill: var(--primary); }

@@ -2,7 +2,7 @@
 
 **Workshop & Tutorials on Agentic AI for Computing Systems Design**
 
-Full-day workshop at [HPCA 2027](https://conf.researchr.org/home/hpca-2027), Salt Lake City, Utah (March 20–24, 2027; workshop day TBA).
+Full-day, in-person workshop at [HPCA 2027](https://conf.researchr.org/home/hpca-2027), Salt Lake Marriott Downtown at City Creek, Salt Lake City, Utah. Workshops and tutorials run Saturday, March 20 and Sunday, March 21, 2027, immediately before the main conference (exact day TBA).
 Contributed papers, invited talks, and hands-on tutorials. Expected participation: 40–80 attendees.
 
 Website: https://harvard-edge.github.io/hpca-2027-arch-2-workshop/ *(after GitHub Pages is enabled)*
@@ -108,7 +108,8 @@ Search for `TODO` in `index.html` to find every placeholder.
 - [x] OpenReview venue URL
 - [x] CFP window (Dec 1, 2026 – Feb 1, 2027)
 - [x] Author notification date (TBD on site; no camera-ready)
-- [ ] Workshop day and room at HPCA 2027
+- [x] Venue (Salt Lake Marriott Downtown at City Creek) and workshop window (Mar 20–21)
+- [ ] Exact workshop day (Sat Mar 20 or Sun Mar 21) and room
 - [ ] Keynote speakers and tutorial presenters (TBA)
 - [x] HPCA 2027 LaTeX template link
 - [x] Review model (single-blind)

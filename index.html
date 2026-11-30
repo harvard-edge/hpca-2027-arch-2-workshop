@@ -52,19 +52,20 @@
       </div>
     </div>
 
-    <!-- Design-loop figure: propose → implement → test → refine -->
+    <!-- Design-loop figure: propose → implement → test → refine.
+         Arcs start and end on the node edges (node r=30 + 1px stroke) so arrow tips touch the circles. -->
     <figure class="hero-figure" aria-label="The agentic design loop: propose, implement, test, refine.">
       <svg viewBox="0 0 320 320" role="img" aria-hidden="true">
         <defs>
-          <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <marker id="arrow" viewBox="0 0 10 10" refX="7.14" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
             <path d="M0,0 L10,5 L0,10 z" class="loop-arrowhead"/>
           </marker>
         </defs>
         <circle cx="160" cy="160" r="112" class="loop-track"/>
-        <path d="M 182 50 A 112 112 0 0 1 270 138" class="loop-arc" marker-end="url(#arrow)"/>
-        <path d="M 270 182 A 112 112 0 0 1 182 270" class="loop-arc" marker-end="url(#arrow)"/>
-        <path d="M 138 270 A 112 112 0 0 1 50 182" class="loop-arc" marker-end="url(#arrow)"/>
-        <path d="M 50 138 A 112 112 0 0 1 138 50" class="loop-arc" marker-end="url(#arrow)"/>
+        <path d="M 190.7 52.3 A 112 112 0 0 1 266.5 125.4" class="loop-arc" marker-end="url(#arrow)"/>
+        <path d="M 267.7 190.7 A 112 112 0 0 1 194.6 266.5" class="loop-arc" marker-end="url(#arrow)"/>
+        <path d="M 129.3 267.7 A 112 112 0 0 1 53.5 194.6" class="loop-arc" marker-end="url(#arrow)"/>
+        <path d="M 52.3 129.3 A 112 112 0 0 1 125.4 53.5" class="loop-arc" marker-end="url(#arrow)"/>
         <g class="loop-node" data-step="0"><circle cx="160" cy="48" r="30"/><text x="160" y="52">Propose</text></g>
         <g class="loop-node" data-step="1"><circle cx="272" cy="160" r="30"/><text x="272" y="164">Build</text></g>
         <g class="loop-node" data-step="2"><circle cx="160" cy="272" r="30"/><text x="160" y="276">Test</text></g>

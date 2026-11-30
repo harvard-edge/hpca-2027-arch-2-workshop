@@ -9,12 +9,11 @@
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---------- Light / dark theme toggle ----------
-     The <head> script sets data-theme before paint. A click saves the choice;
-     without a saved choice, the page follows the system setting. */
+     The <head> script sets data-theme before paint. Light is the default;
+     a click switches the theme and saves the choice in this browser. */
   const root = document.documentElement;
   const themeBtn = document.querySelector('.theme-toggle');
   const themeMeta = document.querySelector('meta[name="theme-color"]');
-  const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
 
   const savedTheme = () => {
     try { const t = localStorage.getItem('theme'); return t === 'light' || t === 'dark' ? t : null; } catch (e) { return null; }
@@ -29,7 +28,7 @@
     if (themeMeta) themeMeta.content = getComputedStyle(root).getPropertyValue('--theme-color').trim() || '#972b34';
   };
 
-  applyTheme(savedTheme() || (systemDark.matches ? 'dark' : 'light'));
+  applyTheme(savedTheme() || 'light');
 
   if (themeBtn) {
     themeBtn.addEventListener('click', () => {
@@ -38,9 +37,6 @@
       applyTheme(next);
     });
   }
-  const onSystemChange = (e) => { if (!savedTheme()) applyTheme(e.matches ? 'dark' : 'light'); };
-  if (systemDark.addEventListener) systemDark.addEventListener('change', onSystemChange);
-  else if (systemDark.addListener) systemDark.addListener(onSystemChange);
 
   /* ---------- OpenReview links ---------- */
   if (config.openreviewUrl) {

@@ -30,24 +30,7 @@
   --nav-h: 64px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --primary: #e0727b;
-    --primary-dark: #f0a0a6;
-    --primary-soft: #3a1d21;
-    --ink: #f2efec;
-    --ink-2: #d4cfca;
-    --muted: #a39d97;
-    --line: #34302d;
-    --bg: #141211;
-    --bg-alt: #1b1917;
-    --card: #211e1c;
-    --accent-gold: #e0b057;
-    --accent-teal: #6cc3cc;
-    --on-primary: #1a0f10;
-    --theme-color: #141211;
-  }
-}
+/* Dark theme: applied only when the toggle sets data-theme="dark". Light is the default. */
 :root[data-theme="dark"] {
   --primary: #e0727b; --primary-dark: #f0a0a6; --primary-soft: #3a1d21;
   --ink: #f2efec; --ink-2: #d4cfca; --muted: #a39d97; --line: #34302d;
